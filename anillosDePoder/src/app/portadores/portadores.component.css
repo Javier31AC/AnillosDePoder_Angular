@@ -1,0 +1,19 @@
+table{
+  margin-top: 5%;
+  margin-left: 30%;
+  margin-right: 30%;
+  border: black solid 1px;
+}
+table td {
+  border: black solid 1px;
+}
+
+.botonera{
+  text-align: center;
+  margin-top: 5%;
+}
+
+.botonera input{
+  padding: 10px;
+  margin: 10px;
+}
